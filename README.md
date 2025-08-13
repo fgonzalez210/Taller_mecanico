@@ -16,13 +16,14 @@ Incluye tres tablas principales:
 
 ## Estructura del Proyecto
 
+```
 Taller_Mecanico/
-│
 ├── scripts/
-│   ├── taller_mecanico.sql          # Estructura + datos de las tablas
-│   └── consultas_ejemplo.sql        # Consultas JOIN, GROUP BY, filtros, etc.
-│
+│   ├── taller_mecanico.sql      # Estructura + datos de las tablas
+│   └── consultas_ejemplo.sql    # Consultas JOIN, GROUP BY, filtros, etc.
 └── README.md
+```
+
 ---
 
 ## Requisitos
@@ -36,28 +37,34 @@ Taller_Mecanico/
 
 1. Abre **pgAdmin** o tu cliente favorito.
 2. Crea una base vacía llamada `Taller_Mecanico`:
+   ```sql
    CREATE DATABASE "Taller_Mecanico";
-3. Ejecuta el script taller_mecanico.sql:
+   ```
+3. Ejecuta el script `taller_mecanico.sql`:
 
- En pgAdmin: clic derecho en la base → Query Tool → abrir el archivo → Run.
+   **En pgAdmin:** clic derecho en la base → Query Tool → abrir el archivo → Run.
 
-   O en consola:
-   bash
-   Copiar
-   Editar
+   **O en consola:**
+   ```bash
    psql -U postgres -d Taller_Mecanico -f scripts/taller_mecanico.sql
+   ```
+
+---
 
 ## Propósito
    
-   Este conjunto de datos es de uso educativo y está diseñado para practicar:
+Este conjunto de datos es de uso educativo y está diseñado para practicar:
 
-   Creación de tablas
-   Inserción y actualización de datos
-   Consultas con SELECT, JOIN, GROUP BY, HAVING
-   Funciones de agregación
-   Exportación e importación de bases
-   Manejo de versiones con Git y GitHub
+- Creación de tablas  
+- Inserción y actualización de datos  
+- Consultas con SELECT, JOIN, GROUP BY, HAVING  
+- Funciones de agregación  
+- Exportación e importación de bases  
+- Manejo de versiones con Git y GitHub  
+
+---
 
 ## Autor
-   Fabián González
-   Proyecto educativo de análisis de datos con SQL + GitHub.
+
+Fabián González  
+Proyecto educativo de análisis de datos con SQL + GitHub.
